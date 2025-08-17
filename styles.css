@@ -1,0 +1,81 @@
+.hero-section {
+  background: linear-gradient(to right, #111, #0a0a0a);
+  color: white;
+  min-height: 100vh;
+}
+.hero-section h1 {
+  font-weight: 700;
+}
+.hero-section p {
+  font-size: 1.25rem;
+}
+.hero-section img {
+  max-height: 500px;
+}
+.features {
+  background-color: #f8f9fa;
+}
+.features h4 {
+  color: #c67c12;
+}
+.features i {
+  margin-bottom: 1rem;
+}
+.testimonials {
+  background: linear-gradient(to right, black, #333);
+}
+.testimonials blockquote {
+  font-style: italic;
+  border-left: 5px solid #f0ad4e;
+  padding-left: 1rem;
+}
+.gallery img {
+  transition: transform 0.3s ease-in-out;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+}
+.contact {
+  background-color: #111;
+}
+.contact textarea,
+.contact input {
+  background-color: #1a1a1a;
+  color: white;
+  border: none;
+}
+.contact button {
+  background-color: #f0ad4e;
+  border: none;
+}
+.contact button:hover {
+  background-color: #c67c12;
+}
+
+
+
+ .hover-effect {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .hover-effect:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
+
+
+    .feature-box i {
+    transition: transform 0.3s ease;
+  }
+
+  .feature-box:hover i {
+    transform: scale(1.2);
+    animation: pulse 1s infinite;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1.1); }
+    50% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+  }
+
